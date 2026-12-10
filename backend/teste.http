@@ -1,0 +1,116 @@
+### - Cadastrar Fornecedor 1
+POST http://localhost:3000/fornecedor
+Content-Type: application/json
+
+{
+    "nome": "Ana",
+    "email": " ana@gmail.com",
+    "cpf": "123.456.789-12",
+    "telefone": "48-98877-6655"
+}
+
+### - Cadastrar Fornecedor 2
+POST http://localhost:3000/fornecedor
+Content-Type: application/json
+
+{
+    "nome": "Bruno",
+    "email": " bruno@gmail.com",
+    "cpf": "456.123.789-23",
+    "telefone": "47-95544-3322"
+}
+
+### - Cadastrar Fornecedor 3
+POST http://localhost:3000/fornecedor
+Content-Type: application/json
+
+{
+    "nome": "Diego",
+    "email": " diego@gmail.com",
+    "cpf": "789.456.123-34",
+    "telefone": "47-94488-7755"
+}
+
+### Consultar Fornecedor
+GET http://localhost:3000/fornecedor/3
+
+### - Teste para Listar os Fornecedores
+
+GET http://localhost:3000/fornecedores
+Content-Type: application/json
+
+### - Teste para Excluir o Fornecedor 1
+DELETE http://localhost:3000/fornecedor/1
+Content-Type: application/json
+
+### - Teste para Atualizar o Fornecedor 3
+PUT http://localhost:3000/fornecedor/3
+Content-Type: application/json
+
+{
+    "nome": "Rodrigo",
+    "cpf": "789.654.321-12",
+    "email": "rodrigo@gmail.com"
+}
+
+############################
+
+### - Cadastrar Chocolate 1
+POST http://localhost:3000/chocolate
+Content-Type: application/json
+
+{
+    "idFornecedor": "1",
+    "tipo": "AMARGO",
+    "peso": "500",
+    "quantidade": "40",
+    "preco": "38.90"
+}
+
+### - Cadastrar Chocolate 2
+POST http://localhost:3000/chocolate
+Content-Type: application/json
+
+{
+    "idFornecedor": "2",
+    "tipo": "LEITE",
+    "peso": "1000",
+    "quantidade": "25",
+    "preco": "52.50"
+}
+
+### - Cadastrar Chocolate 3
+POST http://localhost:3000/chocolate
+Content-Type: application/json
+
+{
+    "idFornecedor": "3",
+    "tipo": "BRANCO",
+    "peso": "250",
+    "quantidade": "60",
+    "preco": "49.70"
+}
+
+### Consultar Chocolate
+GET http://localhost:3000/chocolate/3
+
+### - Teste para Listar os Chocolates
+
+GET http://localhost:3000/chocolates
+Content-Type: application/json
+
+### - Teste para Excluir o Chocolate 1
+DELETE http://localhost:3000/chocolate/1
+Content-Type: application/json
+
+### - Teste para Atualizar o Chocolate 3
+PUT http://localhost:3000/chocolate/3
+Content-Type: application/json
+
+{
+    "idFornecedor": "3",
+    "tipo": "AMARGO",
+    "peso": "750",
+    "quantidade": "35",
+    "preco": "38.90"
+}
